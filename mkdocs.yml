@@ -1,0 +1,26 @@
+site_name: Système de transport intelligent - PDR 2027
+site_description: Synthèse bibliographique - Projet de recherche IMT Nord Europe
+theme:
+  name: material
+  language: fr
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - search.highlight
+markdown_extensions:
+  - admonition
+  - tables
+  - footnotes
+  - pymdownx.arithmatex:
+      generic: true
+nav:
+  - Accueil: index.md
+  - Motivation:
+      - Présentation: motivation/index.md
+      - Questions de recherche: motivation/questions-recherche.md
+      - Éléments de réponse:
+          - Contexte et enjeux: motivation/element-1-contexte.md
+          - État de l'art: motivation/element-2-etat-de-l-art.md
+          - Outils existants: motivation/element-3-outils.md
+          - Questions ouvertes: motivation/element-4-questions-ouvertes.md
+  - Proposition et planning: planning.md
